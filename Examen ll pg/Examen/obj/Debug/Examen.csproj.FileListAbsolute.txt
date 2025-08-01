@@ -1,0 +1,10 @@
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\bin\Debug\Examen.exe.config
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\bin\Debug\Examen.exe
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\bin\Debug\Examen.pdb
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\obj\Debug\Examen.csproj.AssemblyReference.cache
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\obj\Debug\Examen.Form1.resources
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\obj\Debug\Examen.Properties.Resources.resources
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\obj\Debug\Examen.csproj.GenerateResource.cache
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\obj\Debug\Examen.csproj.CoreCompileInputs.cache
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\obj\Debug\Examen.exe
+C:\Users\PROBOOK 650 G1\Desktop\Examen ll pg\Examen\obj\Debug\Examen.pdb
